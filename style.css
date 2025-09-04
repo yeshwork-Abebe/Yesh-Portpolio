@@ -1,0 +1,53 @@
+body{
+    background-color: aqua;
+    background-image: url(k.jpg);
+    background-repeat: no-repeat;
+    }
+   .a{    
+      background-color: darkslategray;
+      ul{
+        background-color: black;
+      }
+   }
+   .dr{
+     background-color:white;
+   }
+  nav{
+    display: flex;
+    gap: 10px;
+    text-align: right;
+
+  }
+   a nav{
+    padding: 5px;
+    text-align: right;
+  }
+  }
+   }
+  .dropdown{
+    position:relative;
+    display: inline-block;
+}
+   .dropdown-content{
+     position: absolute;
+     min-width: 120px;
+     z-index: 1;
+   }
+     .dropdown-content a{
+       padding: 10px;
+       display: block;
+     }
+   }
+     a:hover{
+        color:tomato;
+    }
+  h1{
+      text-Shadow:2Px 4px 3Px black;
+  }
+  footer{
+      color:white;
+      padding: 20px 10px;
+      margin-bottom: ;: ;
+   display:inline-block;
+     
+  }
